@@ -23,5 +23,5 @@ jobs:
 
       - name: Run Linter and Format Check
         run: |
-          ruff check.
-          ruff format --check.
+          ruff check .
+          ruff format --check .
